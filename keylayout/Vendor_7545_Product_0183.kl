@@ -35,7 +35,7 @@ key usage 0x0c003f 9
 key usage 0x0c000f 0
 
 # App Shortcuts
-key usage 0x0c000c TV          WAKE   # Free TV (OQEE)
+key usage 0x0c000c BUTTON_10   WAKE   # Free TV (OQEE)
 key usage 0x0c000d BUTTON_5    WAKE   # Prime Video
 key usage 0x0c000e BUTTON_4    WAKE   # Netflix
 key usage 0x0c0010 BUTTON_9    WAKE   # Canal+
